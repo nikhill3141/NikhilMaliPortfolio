@@ -4,10 +4,8 @@ import { motion, AnimatePresence } from "framer-motion";
 const roles = [
   "Fullstack Developer",
   "Software Engineer",
-  "MERN Stack Engineer",
-  "AI Agent Developer",
-];
-
+  "AI Engineer",
+  "Tech Enthusiast",];
 const RollingText = () => {
   const [index, setIndex] = useState(0);
 
@@ -15,7 +13,7 @@ const RollingText = () => {
     // Automatically switch words every 3 seconds
     const interval = setInterval(() => {
       setIndex((prevIndex) => (prevIndex + 1) % roles.length);
-    }, 3000);
+    }, 4000);
     return () => clearInterval(interval);
   }, []);
 

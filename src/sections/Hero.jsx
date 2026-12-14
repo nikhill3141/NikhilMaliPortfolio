@@ -40,6 +40,12 @@ import { usePublicPosts } from "../admin/hooks/usePublicPost";
 
 const SummaryProjects = [
   {
+    title: "Forest Forms",
+    Goal: "Provides AI Based Form Creation, response analysis with engaging themes.",
+    timeline: "January 2026 - ongoing",
+    technologies: ["Next.js", "Monorepo", "TypeScript", "tRPC", "PostgreSQL"],
+  },
+  {
     title: "CalyM",
     Goal: "Manage all your meetings and emails in just a few clicks with integrated AI agents",
     timeline: "23 March 2026 - ongoing",
@@ -65,12 +71,6 @@ const SummaryProjects = [
       "JWT",
     ],
   },
-  {
-    title: "NM Forms",
-    Goal: "Provides seamless data analysis and shareable links to collect data with customized forms",
-    timeline: "January 2026 - ongoing",
-    technologies: ["Next.js", "Monorepo", "TypeScript", "tRPC", "PostgreSQL"],
-  },
 ];
 
 const socials = [
@@ -95,7 +95,7 @@ const socials = [
     icon: Twitter,
   },
   {
-    href: "mailto:nikhilmali3141@gmail.com",
+    href: "nikhilmali3141@gmail.com",
     label: "Email",
     icon: Mail,
   },
@@ -191,7 +191,7 @@ export default function Hero() {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.45, delay: 0.16 }}
       >
-        I love to Build Softwares and Explore New Technologies.
+        I make ideas into software with automation
       </motion.p>
 
       {/* Project Hook */}

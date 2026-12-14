@@ -3,6 +3,22 @@ import { CheckCircle2, ExternalLink, Github, ArrowUpRight } from "lucide-react";
 
 const projects = [
   {
+    title: "NM Forms",
+    description:
+      "A form-building platform for creating customized forms, collecting data through shareable links, and analyzing responses through a centralized dashboard.",
+    tech: ["Next.js", "TypeScript", "tRPC", "PostgreSQL", "Monorepo"],
+    timeline: "January 2026 — Present",
+    status: "In progress",
+    type: "SaaS Platform",
+    link: "https://nm-form-web.vercel.app/",
+    github: "https://github.com/nikhill3141/NM-Form",
+    highlights: [
+      "Custom form builder",
+      "Shareable data collection links",
+      "Response analytics",
+    ],
+  },
+  {
     title: "NM Auth Service",
     description:
       "A reusable authentication and authorization service designed around modern OIDC and OAuth 2.0 standards, reducing the effort required to implement secure authentication.",
@@ -10,15 +26,14 @@ const projects = [
     timeline: "June 2026 — Present",
     status: "In progress",
     type: "Authentication Service",
-    link: "https://example.com",
-    github: "https://github.com/your-username/nm-auth-service",
+    link: "https://nm-auth-service.onrender.com/",
+    github: "https://github.com/nikhill3141/nm-auth-service",
     highlights: [
       "Authentication & authorization",
       "OIDC-compliant authentication flow",
       "OAuth 2.0 & JWT security",
     ],
   },
-
   {
     title: "CalyM",
     description:
@@ -34,29 +49,37 @@ const projects = [
     timeline: "March 2026 — Present",
     status: "In progress",
     type: "AI Platform",
-    link: "https://example.com",
-    github: "https://github.com/your-username/calym",
+    link: "https://calym.in",
+    github: "https://github.com/nikhill3141/calym",
     highlights: [
       "AI-powered meeting management",
       "Email automation",
       "Google API & OpenAI integration",
     ],
   },
-
   {
-    title: "NM Forms",
+    title: "NM Polling Web App",
     description:
-      "A form-building platform for creating customized forms, collecting data through shareable links, and analyzing responses through a centralized dashboard.",
-    tech: ["Next.js", "TypeScript", "tRPC", "PostgreSQL", "Monorepo"],
-    timeline: "January 2026 — Present",
-    status: "In progress",
-    type: "SaaS Platform",
-    link: "https://example.com",
-    github: "https://github.com/your-username/nm-forms",
+      "A real-time polling web app built with React, Node.js, Express, MongoDB, Socket.io, and OpenAI API integration.",
+    tech: [
+      "React.js",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Socket.io",
+      "JWT",
+      "Tailwind CSS",
+      "OpenAI API",
+    ],
+    timeline: "2026",
+    status: "Completed",
+    type: "Polling Web App",
+    link: "https://nm-polling.vercel.app/",
+    github: "https://github.com/nikhill3141/NM-Polling",
     highlights: [
-      "Custom form builder",
-      "Shareable data collection links",
-      "Response analytics",
+      "Real-time polling with Socket.io",
+      "AI-powered features",
+      "Full-stack React and Node.js application",
     ],
   },
 
@@ -198,10 +221,7 @@ export default function Projects({ sectionRef }) {
                   >
                     <span>Live</span>
 
-                    <ExternalLink
-                      size={13}
-                      className=""
-                    />
+                    <ExternalLink size={13} className="" />
                   </a>
 
                   <a
@@ -266,8 +286,6 @@ export default function Projects({ sectionRef }) {
                 ))}
               </div>
             </div>
-
-
           </motion.article>
         ))}
       </div>

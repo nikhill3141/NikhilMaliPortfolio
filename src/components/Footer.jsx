@@ -19,7 +19,7 @@ const navLinks = [
 const socialLinks = [
   {
     label: "GitHub",
-    href: "https://github.com/your-username",
+    href: "https://github.com/nikhill3141",
     icon: Github,
   },
   {
@@ -34,7 +34,7 @@ const socialLinks = [
   },
   {
     label: "Email",
-    href: "mailto:you@example.com",
+    href: "mailto:nikhilmali3141@gmail.com",
     icon: Mail,
   },
 ];
@@ -63,7 +63,6 @@ export default function Footer() {
       {/* ================= QUOTE ================= */}
       <div className="mb-12">
         <div className="relative isolate min-h-[220px] overflow-hidden rounded-2xl border border-white/10 bg-white/[0.035] px-6 py-8 shadow-[0_0_60px_rgba(255,255,255,0.025)] sm:px-10 sm:py-10">
-        
           {/* Subtle top highlight */}
           <div className="pointer-events-none absolute left-1/2 top-0 h-px w-40 -translate-x-1/2 bg-gradient-to-r from-transparent via-white/30 to-transparent" />
 
